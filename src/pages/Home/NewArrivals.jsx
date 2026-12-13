@@ -16,7 +16,7 @@ const NewArrivals = () => {
 
     const fetchProducts = async () => {
       try {
-        const req = await fetch("http://localhost:3000/products", {
+        const req = await fetch("https://nova-o3wd.onrender.com/products", {
           signal: controller.signal,
         });
 
