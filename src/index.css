@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "@fontsource-variable/playfair-display";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --color-cream: #f8f3ed;
+  --color-H-cream: #ede3d8;
+  --color-beige: #e8d8c8;
+  --color-header: #faf2eb;
+  --color-primary: #4a2e20;
+  --color-dark-brown: #2b1b14;
+  --color-text: #1c1a18;
+  --color-accent: #b88a62;
+}
+
+body {
+  @apply bg-cream;
+}
+
+@theme {
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@layer base {
+  h1 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  .catego {
+    @apply w-40 h-25 bg-beige rounded-xl flex flex-col items-center justify-start shadow-md cursor-pointer;
+  }
+  .dokme {
+    @apply text-cream hover:text-primary transition-all duration-300;
+  }
+
+  .imgh {
+    @apply h-18 object-contain transition-transform duration-400 ease-in-out group-hover:scale-140;
+  }
+}
+
+@layer components {
+  .new-arrivals-slider .swiper-slide {
+    height: auto;
+  }
+
+  .new-arrivals-slider .swiper-button-next,
+  .new-arrivals-slider .swiper-button-prev {
+    width: 20px !important;
+    height: 20px !important;
+
+    top: auto !important;
+    bottom: 0 !important;
+    margin-top: 0 !important;
+
+    border-radius: 9999px !important;
+    background-color: white !important;
+    color: #4a2e20 !important;
+
+    box-shadow: 0 2px 8px rgba(74, 46, 32, 0.15);
+    transition: all 0.3s ease;
+  }
+
+  .new-arrivals-slider .swiper-button-next {
+    right: calc(50% - 23px) !important;
+    left: auto !important;
+    bottom: 0px !important;
+  }
+
+  .new-arrivals-slider .swiper-button-prev {
+    right: auto !important;
+    left: calc(50% - 23px) !important;
+    
+  }
+
+  .new-arrivals-slider .swiper-button-next::after,
+  .new-arrivals-slider .swiper-button-prev::after {
+    font-size: 2px !important;
+    font-weight: 600 !important;
+  }
+
+  .new-arrivals-slider .swiper-button-next:hover,
+  .new-arrivals-slider .swiper-button-prev:hover {
+    background-color: #4a2e20 !important;
+    color: #f8f3ed !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .new-arrivals-slider .swiper-button-next,
+  .new-arrivals-slider .swiper-button-prev,
+  .new-arrivals-slider .swiper-pagination {
+    display: none !important;
+  }
+}
