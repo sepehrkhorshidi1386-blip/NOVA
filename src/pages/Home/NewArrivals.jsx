@@ -16,7 +16,7 @@ const NewArrivals = () => {
 
     const fetchProducts = async () => {
       try {
-        const req = await fetch("https://nova-o3wd.onrender.com/products", {
+        const req = await fetch("/products.json", {
           signal: controller.signal,
         });
 
@@ -29,7 +29,7 @@ const NewArrivals = () => {
         setProducts({
           loading: false,
           error: "",
-          data: res,
+          data: res.products,
         });
       } catch (error) {
         if (error.name !== "AbortError") {
@@ -63,7 +63,6 @@ const NewArrivals = () => {
     );
   }
 
-
   return (
     <section className="mt-16 mb-5 px-4 sm:px-6 lg:px-10">
       <div className="flex items-center justify-between mb-8">
@@ -86,7 +85,6 @@ const NewArrivals = () => {
         </Link>
       </div>
 
-      
       <Swiper
         modules={[Navigation, Grid, A11y]}
         navigation

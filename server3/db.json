@@ -1,3 +1,4 @@
+
 {
   "products": [
     {
@@ -5,111 +6,110 @@
       "name": "Premium Sunglasses",
       "category": "accessories",
       "price": 119.99,
-      "image": "https://nova-o3wd.onrender.com/images/accessories/blue-chronograph-watch-clipart-.webp",
+      "image": "/images/products/accessories/blue-chronograph-watch-clipart-.webp",
       "description": "Minimalist sunglasses with a classic dark frame.",
       "isNew": true,
       "stock": 8,
-      "discount" : 21
+      "discount": 21
     },
     {
       "id": "2",
       "name": "Classic Sneakers",
       "category": "shoes",
       "price": 89.99,
-      "image": "https://nova-o3wd.onrender.com/images/shoes/blue-and-white-sneaker-clipart-.webp",
+      "image": "/images/products/shoes/blue-and-white-sneaker-clipart-.webp",
       "description": "Comfortable classic sneakers for everyday wear.",
       "isNew": true,
       "stock": 12,
-      "discount" : 11
+      "discount": 11
     },
     {
       "id": "3",
       "name": "Nice Jacket",
       "category": "clothes",
       "price": 63.5,
-      "image": "https://nova-o3wd.onrender.com/images/clothes/jacket-clipart.webp",
+      "image": "/images/products/clothes/jacket-clipart.webp",
       "description": "Soft knit sweater with a premium minimal style in you.",
       "isNew": true,
       "stock": 6,
-      "discount" : 3
+      "discount": 3
     },
     {
       "id": "4",
       "name": "jean jacket",
       "category": "clothes",
       "price": 99,
-      "image": "https://nova-o3wd.onrender.com/images/clothes/sherpa-clipart-.webp",
+      "image": "/images/products/clothes/sherpa-clipart-.webp",
       "description": "A classic brown cap with a clean, versatile look.",
       "isNew": true,
       "stock": 5,
-      "discount" : 9
+      "discount": 9
     },
     {
       "id": "5",
       "name": "Leather Handbag",
       "category": "bags",
       "price": 65.25,
-      "image": "https://nova-o3wd.onrender.com/images/bags/pink-leather-satchel-clipart-.webp",
+      "image": "/images/products/bags/pink-leather-satchel-clipart-.webp",
       "description": "Premium pink handbag with a minimalist design.",
       "isNew": true,
       "stock": 8,
-      "discount" : 20
+      "discount": 20
     },
-     {
-      "id" : "6",
-      "name" : "Wool Jacket",
-      "category" : "clothes",
-      "price" : 48.22,
-      "image" : "https://nova-o3wd.onrender.com/images/clothes/jacket-clipart-woman.webp",
+    {
+      "id": "6",
+      "name": "Wool Jacket",
+      "category": "clothes",
+      "price": 48.22,
+      "image": "/images/products/clothes/jacket-clipart-woman.webp",
       "description": "Elegant cream wool jacket for pretty woman just incase.",
       "isNew": true,
       "stock": 3,
-      "discount" : 2
+      "discount": 2
     },
     {
-      "id" : "7",
-      "name" : "bow-tie",
-      "category" : "accessories",
-      "price" : 23,
-      "image" : "https://nova-o3wd.onrender.com/images/accessories/navy-satin-bow-clipart-.webp",
+      "id": "7",
+      "name": "bow-tie",
+      "category": "accessories",
+      "price": 23,
+      "image": "/images/products/accessories/navy-satin-bow-clipart-.webp",
       "description": "Elegant brown trousers with a tailored silhouette.",
       "isNew": true,
       "stock": 11,
-      "discount" : 22
+      "discount": 22
     },
-     {
-      "id" : "8",
-      "name" : "wallet",
-      "category" : "bags",
-      "price" : 18,
-      "image" : "https://nova-o3wd.onrender.com/images/bags/leather-bifold-wallet-clipart-.webp",
+    {
+      "id": "8",
+      "name": "wallet",
+      "category": "accessories",
+      "price": 18,
+      "image": "/images/products/bags/leather-bifold-wallet-clipart-.webp",
       "description": "Elegant brown trousers with a tailored silhouette.",
       "isNew": true,
       "stock": 4,
-      "discount" : 36
+      "discount": 36
     },
     {
-      "id" : "9",
-      "name" : "NIKE shoes",
-      "category" : "shoes",
-      "price" : 27.33,
-      "image" : "https://nova-o3wd.onrender.com/images/shoes/shoes.webp",
+      "id": "9",
+      "name": "NIKE shoes",
+      "category": "shoes",
+      "price": 27.33,
+      "image": "/images/products/shoes/shoes.webp",
       "description": "Elegant brown trousers with a tailored silhouette.",
       "isNew": true,
       "stock": 6,
-      "discount" : 18
+      "discount": 18
     },
     {
       "id": "10",
       "name": "cargo Trousers",
       "category": "clothes",
       "price": 89.99,
-      "image": "https://nova-o3wd.onrender.com/images/clothes/black-cargo-pants-clipart-.webp",
+      "image": "/images/products/clothes/black-cargo-pants-clipart-.webp",
       "description": "Elegant brown trousers with a tailored silhouette.",
       "isNew": true,
       "stock": 7,
-      "discount" : 33
+      "discount": 33
     }
-   
   ]
 }
