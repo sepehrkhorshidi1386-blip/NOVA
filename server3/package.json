@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "server":"npx json-server ./db.json"
-  },
+   "start": "json-server ./db.json --port $PORT"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
